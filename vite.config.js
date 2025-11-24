@@ -8,4 +8,7 @@ export default defineConfig({
     host: "0.0.0.0", // Barcha network interfacelarga bind qilish
     port: 5173,
   },
+  build: {
+    outDir: "build", // PM2 serve uchun build papkasi
+  },
 });
