@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>partners</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Console error filter for Chrome extensions -->
+    <script>
+      (function () {
+        const originalError = console.error;
+        console.error = function (...args) {
+          const message = args.join(" ");
+          if (
+            message.includes("chrome-extension") ||
+            message.includes("ERR_FILE_NOT_FOUND") ||
+            message.includes("extensionState.js") ||
+            message.includes("heuristicsReDefinitions.js") ||
+            message.includes("utils.js")
+          ) {
+            return;
+          }
+          originalError.apply(console, args);
+        };
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
