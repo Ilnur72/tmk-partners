@@ -9,6 +9,6 @@ export default defineConfig({
     port: 5173,
   },
   build: {
-    outDir: "build", // PM2 serve uchun build papkasi
+    outDir: "dist", // Default Vite output papkasi
   },
 });

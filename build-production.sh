@@ -15,11 +15,11 @@ echo "✅ Dependencies installed"
 npm run build
 
 echo "✅ Build completed!"
-echo "📁 Built files are in 'build' directory"
+echo "📁 Built files are in 'dist' directory"
 echo ""
 echo "🔧 PM2 commands:"
 echo "pm2 stop tmk-partners"
-echo "pm2 start 'serve -s build -l 8088' --name tmk-partners"
+echo "pm2 start 'serve -s dist -l 8088' --name tmk-partners"
 echo ""
 echo "🔗 Application will be available at:"
 echo "http://YOUR_SERVER_IP:8088"
